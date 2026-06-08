@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manish Khadka – Resume</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; color: #1a1a1a; background: #fff; line-height: 1.55; }
+  .page { max-width: 860px; margin: 0 auto; display: grid; grid-template-columns: 260px 1fr; min-height: 100vh; }
+
+  /* Sidebar */
+  .sidebar { background: #0F6E56; color: #e1f5ee; padding: 36px 24px; }
+  .avatar { width: 72px; height: 72px; border-radius: 50%; background: #1D9E75; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 14px; letter-spacing: 1px; }
+  .sidebar h1 { font-size: 20px; font-weight: 700; color: #fff; line-height: 1.2; margin-bottom: 4px; }
+  .sidebar .role { font-size: 11px; color: #9FE1CB; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 28px; }
+
+  .sidebar-section { margin-bottom: 24px; }
+  .sidebar-section h2 { font-size: 10px; text-transform: uppercase; letter-spacing: 1.5px; color: #5DCAA5; font-weight: 700; margin-bottom: 10px; border-bottom: 1px solid #1D9E75; padding-bottom: 5px; }
+
+  .contact-item { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px; font-size: 12px; color: #c8f0e3; }
+  .contact-icon { font-size: 13px; margin-top: 1px; color: #5DCAA5; flex-shrink: 0; }
+
+  .skill-tag { display: inline-block; background: #085041; color: #9FE1CB; font-size: 11px; padding: 3px 8px; border-radius: 3px; margin: 2px 2px 2px 0; }
+
+  .cert-item { font-size: 11.5px; color: #c8f0e3; margin-bottom: 7px; padding-left: 10px; position: relative; line-height: 1.4; }
+  .cert-item::before { content: '▸'; position: absolute; left: 0; color: #5DCAA5; font-size: 10px; top: 1px; }
+
+  .edu-item { margin-bottom: 12px; }
+  .edu-degree { font-size: 12px; font-weight: 600; color: #e1f5ee; }
+  .edu-school { font-size: 11px; color: #9FE1CB; margin-top: 1px; }
+  .edu-date { font-size: 10.5px; color: #5DCAA5; margin-top: 1px; }
+
+  /* Main */
+  .main { padding: 36px 32px; background: #fff; }
+
+  .summary-box { background: #f7faf9; border-left: 3px solid #0F6E56; padding: 14px 16px; border-radius: 0 6px 6px 0; margin-bottom: 28px; }
+  .summary-box p { font-size: 12.5px; color: #333; line-height: 1.6; }
+
+  .section { margin-bottom: 24px; }
+  .section-title { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #0F6E56; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+  .section-title::after { content: ''; flex: 1; height: 1px; background: #d0e9e3; }
+
+  .job { margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid #f0f0f0; }
+  .job:last-child { border-bottom: none; margin-bottom: 0; }
+  .job-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 2px; }
+  .job-title { font-size: 13.5px; font-weight: 700; color: #1a1a1a; }
+  .job-badge { background: #E1F5EE; color: #085041; font-size: 10.5px; padding: 2px 8px; border-radius: 10px; font-weight: 600; white-space: nowrap; }
+  .job-meta { display: flex; justify-content: space-between; margin-bottom: 7px; }
+  .job-company { font-size: 12px; color: #0F6E56; font-weight: 600; }
+  .job-date { font-size: 11px; color: #888; }
+  .job ul { padding-left: 14px; }
+  .job ul li { margin-bottom: 4px; font-size: 12px; color: #444; line-height: 1.5; }
+
+  .current-badge { background: #0F6E56; color: #fff; font-size: 9px; text-transform: uppercase; letter-spacing: 1px; padding: 2px 7px; border-radius: 10px; font-weight: 700; margin-left: 7px; vertical-align: middle; }
+
+  @media print {
+    .page { display: grid; grid-template-columns: 240px 1fr; }
+    body { font-size: 11.5px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="avatar">MK</div>
+    <h1>Manish Khadka</h1>
+    <div class="role">Senior CS &amp; Solutions Engineer</div>
+
+    <div class="sidebar-section">
+      <h2>Contact</h2>
+      <div class="contact-item"><span class="contact-icon">📍</span><span>Penshurst, NSW 2222</span></div>
+      <div class="contact-item"><span class="contact-icon">✉</span><span>Manishalex78@gmail.com</span></div>
+      <div class="contact-item"><span class="contact-icon">📞</span><span>0433 856 058</span></div>
+      <div class="contact-item"><span class="contact-icon">🔗</span><span>LinkedIn: Manish Khadka</span></div>
+    </div>
+
+    <div class="sidebar-section">
+      <h2>Core Skills</h2>
+      <span class="skill-tag">Customer Success</span>
+      <span class="skill-tag">Solutions Consulting</span>
+      <span class="skill-tag">APAC Operations</span>
+      <span class="skill-tag">Stakeholder Mgmt</span>
+      <span class="skill-tag">Enterprise Architecture</span>
+      <span class="skill-tag">PSA / RMM</span>
+      <span class="skill-tag">Microsoft Azure</span>
+      <span class="skill-tag">Active Directory</span>
+      <span class="skill-tag">M365 / Exchange</span>
+      <span class="skill-tag">VMware / Hyper-V</span>
+      <span class="skill-tag">IT Documentation</span>
+      <span class="skill-tag">SLA Management</span>
+      <span class="skill-tag">Partner Enablement</span>
+      <span class="skill-tag">Technical Presentations</span>
+    </div>
+
+    <div class="sidebar-section">
+      <h2>Certifications</h2>
+      <div class="cert-item">AZ-104 Microsoft Azure Administrator Associate</div>
+      <div class="cert-item">Kaseya Certified Administrator – Autotask PSA</div>
+      <div class="cert-item">Datto Certified Practitioner (RMM)</div>
+      <div class="cert-item">IT Glue Certified Administrator</div>
+      <div class="cert-item">MITRE ATT&CK Defender™ – ATT&CK Fundamentals</div>
+    </div>
+
+    <div class="sidebar-section">
+      <h2>Education</h2>
+      <div class="edu-item">
+        <div class="edu-degree">Bachelor of Business Information Systems</div>
+        <div class="edu-school">Victoria University, Sydney</div>
+        <div class="edu-date">Mar 2017 – Nov 2018</div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-degree">Diploma in Information Technology</div>
+        <div class="edu-school">ECA Graduate Institute, Sydney</div>
+        <div class="edu-date">Mar 2016 – Feb 2017</div>
+      </div>
+    </div>
+
+    <div style="font-size:10.5px; color:#5DCAA5; margin-top: 8px;">References available on request</div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+
+    <div class="summary-box">
+      <p>Senior Customer Success and Solutions Engineer with 6+ years across managed IT services, SaaS, and enterprise technology. Currently the sole support engineer for the APAC region at SAP LeanIX — owning end-to-end customer outcomes, delivering solution advice, and representing the brand at partner and company events. Known for translating complex technical concepts into clear business value and building long-term stakeholder relationships that drive retention and growth.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Experience</div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Senior Customer Support Engineer <span class="current-badge">Current</span></div>
+          <div class="job-badge">SAP LeanIX</div>
+        </div>
+        <div class="job-meta">
+          <div class="job-company">SAP LeanIX, Sydney</div>
+          <div class="job-date">2024 – Present</div>
+        </div>
+        <ul>
+          <li>Sole support engineer covering the entire APAC region, owning the end-to-end customer experience for enterprise clients across the territory</li>
+          <li>Delivered tailored customer solution advice, aligning LeanIX's enterprise architecture management (EAM) capabilities to each client's strategic objectives</li>
+          <li>Represented LeanIX as a technical spokesperson at partner and company events, presenting product capabilities and best practices to diverse audiences</li>
+          <li>Partnered with sales and product teams to scope client requirements and accelerate time-to-value for onboarding and expansion</li>
+          <li>Served as the primary escalation point for APAC customers, ensuring timely resolution and high satisfaction across a complex enterprise product portfolio</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Service Delivery Manager</div>
+          <div class="job-badge">Powernet IT</div>
+        </div>
+        <div class="job-meta">
+          <div class="job-company">Powernet IT, Sydney</div>
+          <div class="job-date">May 2022 – Present</div>
+        </div>
+        <ul>
+          <li>Managed a diverse client portfolio spanning SMB to enterprise, serving as the primary relationship owner and strategic point of contact</li>
+          <li>Proactively identified growth opportunities within client environments, collaborating with internal teams to deliver impactful technical solutions</li>
+          <li>Drove product adoption and upsell outcomes by communicating complex technical capabilities in accessible, business-focused language</li>
+          <li>Ensured SLA adherence across all accounts, identifying service patterns and resolving recurring issues proactively</li>
+          <li>Bridged Service Delivery and Account Management functions, improving satisfaction and long-term client retention</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Customer Success Engineer</div>
+          <div class="job-badge">Kaseya Ltd</div>
+        </div>
+        <div class="job-meta">
+          <div class="job-company">Kaseya Ltd, Sydney</div>
+          <div class="job-date">June 2023 – Present</div>
+        </div>
+        <ul>
+          <li>Primary technical contact for a portfolio of MSP clients, specialising in Professional Services Automation (PSA / Autotask)</li>
+          <li>Led a training session for ~70 partners, guiding them toward product certification and improving platform adoption</li>
+          <li>Collaborated with sales to communicate product value, directly contributing to cross-sell and upsell outcomes</li>
+          <li>Scoped client requirements and coordinated across teams to ensure delivery aligned with client expectations</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Level 2 Service Desk Technician</div>
+          <div class="job-badge">Powernet IT</div>
+        </div>
+        <div class="job-meta">
+          <div class="job-company">Powernet IT, Sydney</div>
+          <div class="job-date">Aug 2021 – May 2023</div>
+        </div>
+        <ul>
+          <li>Provided Level 2 technical support across a broad client base, handling escalations from L1 and resolving complex infrastructure issues</li>
+          <li>Mentored Level 1 technicians, contributing to team capability uplift and improved first-contact resolution rates</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Assistant Team Leader / Junior Systems Administrator</div>
+          <div class="job-badge">BlueScale IT</div>
+        </div>
+        <div class="job-meta">
+          <div class="job-company">BlueScale IT, Sydney</div>
+          <div class="job-date">Feb 2020 – Aug 2021</div>
+        </div>
+        <ul>
+          <li>Led incident triage, task delegation, and escalation management across a multi-client MSP environment</li>
+          <li>Onboarded and trained new starters, maintaining team performance and service quality standards</li>
+          <li>Administered servers, workstations, backups, and networking infrastructure (Cisco Meraki) across 6+ client organisations</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>
